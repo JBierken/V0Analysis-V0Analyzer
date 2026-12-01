@@ -114,7 +114,7 @@
             "globalTag":    "140X_dataRun3_Prompt_v2"
         },
         "Run2024H_M1"  : {
-            "dataset":      "/Muon1/Run2024H-MINIv6NANOv15-v1/MINIAOD",
+            "dataset":      "/Muon1/Run2024H-MINIv6NANOv15-v2/MINIAOD",
             "globalTag":    "150X_dataRun3_v2"
         },
         "Run2024H_M1_PromptReco"  : {
