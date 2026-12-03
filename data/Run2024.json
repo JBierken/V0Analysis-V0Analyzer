@@ -9,6 +9,14 @@
             "dataset":     "/DYto2L-2Jets_Bin-MLL-50-PTLL-100_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24MiniAODv6-150X_mcRun3_2024_realistic_v2-v3/MINIAODSIM", 
             "globalTag":    "150X_mcRun3_2024_realistic_v2"
         },
+        "DYJetsTo2E_M50"  : {
+            "dataset":     "/DYto2E-2Jets_Bin-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24MiniAOD-140X_mcRun3_2024_realistic_v26-v4/MINIAODSIM",
+            "globalTag":    "150X_mcRun3_2024_realistic_v2"
+        },
+        "DYJetsTo2Mu_M50"  : {
+            "dataset":     "/DYto2Mu-2Jets_Bin-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/RunIII2024Summer24MiniAODv6-150X_mcRun3_2024_realistic_v2-v6/MINIAODSIM",
+            "globalTag":    "150X_mcRun3_2024_realistic_v2"
+        },
         "Run2024B_M0"  : {
             "dataset":      "/Muon0/Run2024B-MINIv6NANOv15-v1/MINIAOD",
             "globalTag":    "150X_dataRun3_v2"

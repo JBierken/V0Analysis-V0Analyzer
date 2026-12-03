@@ -10,8 +10,8 @@ config = config()
 
 # data configuration
 year                                    = "2024" 
-era                                     = 'Run2024H_M1'
-#era                                     = 'DYJetsTo2L_M50_Prompt'
+#era                                     = 'Run2024H_M1'
+era                                     = 'DYJetsTo2Mu_M50'
 primary_dataset                         = "Muon"
 process                                 = "V0Analyzer"
 
